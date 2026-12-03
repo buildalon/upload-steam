@@ -22,7 +22,7 @@
   "dependencies": {
     "@actions/core": "^3.0.1",
     "@actions/exec": "^3.0.0",
-    "@actions/glob": "^0.7.0",
+    "glob": "^15.0.0",
     "steam-totp": "^2.1.2"
   },
   "devDependencies": {
@@ -31,9 +31,6 @@
     "esbuild": "^0.28.2",
     "shx": "^0.4.0",
     "typescript": "^7.0.2"
-  },
-  "overrides": {
-    "minimatch": "^11.0.10"
   },
   "scripts": {
     "build": "npm run clean && npm run bundle",
