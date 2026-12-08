@@ -1,6 +1,6 @@
 import { SteamCMD } from './steamcmd';
 import * as core from '@actions/core';
-import * as glob from '@actions/glob';
+import { create } from './glob';
 import * as path from 'path';
 import * as fs from 'fs';
 
@@ -157,8 +157,7 @@ async function verify_temp_dir(): Promise<void> {
 }
 
 async function getDirectoryFromGlob(globPattern: string): Promise<string> {
-    const globber = await glob.create(globPattern, { matchDirectories: true });
-    const matches = await globber.glob();
+    const matches = await (await create(globPattern, { matchDirectories: true })).glob();
     if (matches.length === 0) {
         core.info(`No matches found for glob pattern: ${globPattern}`);
         return null;
