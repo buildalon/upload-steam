@@ -1,6 +1,6 @@
 {
   "name": "upload-steam",
-  "version": "2.1.3",
+  "version": "2.1.4",
   "description": "A GitHub Action for uploading an app build or workshop item to Steam.",
   "author": "buildalon",
   "repository": {
@@ -22,16 +22,16 @@
   "dependencies": {
     "@actions/core": "^3.0.1",
     "@actions/exec": "^3.0.0",
-    "glob": "^15.0.0",
-    "minimatch": "^11.0.10",
+    "glob": "^15.0.9",
+    "minimatch": "^11.0.19",
     "steam-totp": "^2.1.2"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.5",
     "@types/steam-totp": "^2.1.2",
     "esbuild": "^0.28.2",
     "shx": "^0.4.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "scripts": {
     "build": "npm run clean && npm run bundle",
