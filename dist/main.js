@@ -19752,9 +19752,6 @@ function checkError(line) {
   if (line.includes("Cached credentials not found.")) {
     throw new Error("Cached credentials not found.");
   }
-  if (line.includes("CWorkThreadPool::~CWorkThreadPool: work processing queue not empty")) {
-    throw new Error(`SteamCMD is still running or is stuck and hasn't fully shut down!`);
-  }
 }
 
 // node_modules/glob/dist/esm/index.min.js
