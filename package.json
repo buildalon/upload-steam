@@ -23,7 +23,7 @@
     "@actions/core": "^3.0.1",
     "@actions/exec": "^3.0.0",
     "glob": "^15.0.9",
-    "minimatch": "^11.0.19",
+    "minimatch": "^11.0.33",
     "steam-totp": "^2.1.2"
   },
   "devDependencies": {
